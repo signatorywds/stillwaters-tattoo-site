@@ -1394,6 +1394,27 @@ button {
     color: rgba(247,242,232,.58);
 }
 
+.footer-credit {
+    text-align: center;
+    margin-top: .25rem;
+    font-size: .68rem;
+    letter-spacing: .08em;
+}
+
+    .footer-credit a {
+        display: inline-block;
+        padding: .5rem .75rem;
+        color: rgba(247,242,232,.75);
+        text-decoration: underline;
+        text-decoration-color: rgba(247,242,232,.3);
+        text-underline-offset: .3em;
+    }
+
+        .footer-credit a:hover {
+            color: var(--cream);
+            text-decoration-color: var(--cream);
+        }
+
 .divider-soft {
     max-width: 120px;
     margin: 1.25rem auto;
